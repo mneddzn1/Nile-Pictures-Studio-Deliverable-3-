@@ -11,8 +11,9 @@ This deliverable builds on Deliverables 1 & 2 (requirements, use cases) by model
 - adham shams 24-101192
 ## Contents
 ```
+SRS Report #2                                (Mostafa)
+SSD- Create&Update Scheduling Model Diagrams (Mostafa)
 /report-1          Domain Modelling & Behavioural Models (Word/PDF)
-/report-2          SRS (Volere) — Project Drivers + Functional Requirements (Word/PDF)
 /diagrams
   domain-class/     Noun Technique + UML Domain Class Diagram
   use-case/         CRUD Matrix + Updated Use Case Diagram
