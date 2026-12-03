@@ -11,23 +11,20 @@ This deliverable builds on Deliverables 1 & 2 (requirements, use cases) by model
 - adham shams 24-101192
 ## Contents
 ```
-SRS Report #2 — Mostafa
-
-SSD — Create & Update Scheduling Model Diagrams — Mostafa
-
-report-1 — Domain Modelling & Behavioural Models (Word/PDF)
-
+SRS Report #2              Mostafa
+SSD - Scheduling Model Diagrams
+  Mostafa                  Create Shooting Schedule, Update Shooting Schedule
+  Tarek                    Approve Exception, Compare Shooting Schedules
+  Sami                     Create & Send Call Sheets, Confirm Call Sheet
+  Adham                    Update Scene Status, Store Location Info & Permits
+report-1                   Domain Modelling & Behavioural Models (Word/PDF)
 diagrams
+  domain-class             Noun Technique + UML Domain Class Diagram
+  use-case                 CRUD Matrix + Updated Use Case Diagram
+  activity                 3 Activity Diagrams (use-case level)
+  sequence                 8 System Sequence Diagrams (2 per member)
+  state-machine            2 State Machine Diagrams
 
-domain-class — Noun Technique + UML Domain Class Diagram
-
-use-case — CRUD Matrix + Updated Use Case Diagram
-
-activity — 3 Activity Diagrams (use-case level)
-
-sequence — 8 System Sequence Diagrams
-
-state-machine — 2 State Machine Diagrams
 ```
  
 ## What's in Each Diagram Set
